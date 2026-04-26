@@ -43,6 +43,7 @@ Then explore topics as you need them. This resource is modular. Dip into specifi
 ### Tools & Technologies
 - [Software & Model Guides](#software--model-guides)
   - [Cost & Token Management](#cost--token-management)
+- [Building Your Own AI Workflows](Building-Your-Own-AI-Workflows.md)
 
 ### Reference
 - [References](#references)
@@ -369,6 +370,10 @@ AI can accelerate presentation creation and help communicate complex AI concepts
 
 > [!NOTE]
 > We link to external reviews rather than writing our own. Tools and models change too quickly. This keeps the resource current and maintainable.
+
+## Configuring AI tools for your workflow
+
+**[Building Your Own AI Workflows](Building-Your-Own-AI-Workflows.md)** — A guide to the no-code customisation features built into every major LLM platform: Custom GPTs, Claude Projects, Gemini Gems, and Microsoft Copilot Studio. Covers what each platform offers, individual vs. team deployment, and how to start hardening a workflow before any coding begins.
 
 ## AI Design Tools
 
