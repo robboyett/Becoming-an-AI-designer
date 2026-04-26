@@ -87,9 +87,43 @@ OpenAI gives you two distinct features here, and they serve different purposes.
 
 ---
 
-### Microsoft Copilot: Copilot Studio
+### Microsoft 365: Agent Builder, SharePoint Agents, and Copilot Studio
 
-For organisations on Microsoft 365, **Copilot Studio** is the no-code tool for building custom AI agents. These agents can be deployed within Teams, SharePoint, or as standalone web experiences. You define the agent's persona, its knowledge sources (SharePoint sites, uploaded files, external URLs), and the topics it handles.
+The naming here is genuinely confusing. "Microsoft Copilot", "Microsoft 365 Copilot", and "Copilot Studio" are three distinct things that are easy to conflate. A quick clarification before getting into the detail:
+
+- **Microsoft Copilot** — the general AI assistant built into Windows and the web, available for free. Not what this section is about.
+- **Microsoft 365 Copilot** — AI embedded across the Office suite (Word, Excel, Teams, Outlook). Requires a paid add-on licence. This is what most corporate users encounter day-to-day.
+- **Copilot Studio** — the no-code tool for building and deploying custom AI agents. Separate product, separate licence, more capability and governance.
+
+If your organisation has Microsoft 365 Copilot, you likely already have access to at least two ways to build custom agents — without needing to open Copilot Studio at all.
+
+**[Decide which Copilot is right for you — Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/copilot/which-copilot-for-your-organization)**
+
+---
+
+#### Entry point 1: Agent Builder (inside M365 Copilot)
+
+The simplest option. [Agent Builder](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder) is built into the Microsoft 365 Copilot app and lets you create a task-focused agent using plain language — no separate tool, no IT involvement. You describe what the agent should do, point it at knowledge sources (SharePoint folders, OneDrive files, websites), and it's ready to use in Teams or the M365 Copilot app.
+
+Good for: quick, personal or small-team tools that don't need governance or complex integrations. If you just want a configured AI collaborator that knows your design brief or brand guidelines, this is the fastest path.
+
+**[Build agents with Agent Builder — Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents)**
+
+---
+
+#### Entry point 2: SharePoint Agents
+
+If your team stores documents in SharePoint, you can [create an agent directly inside a SharePoint site](https://support.microsoft.com/en-us/office/create-an-agent-in-sharepoint-d16c6ca1-a8e3-4096-af49-67e1cfdddd42) — no separate tool required. The agent is automatically grounded in that site's content and can be shared with anyone who has access to the site.
+
+This is particularly useful for design teams maintaining a design system, research repository, or project documentation in SharePoint. The agent becomes a natural language interface to that content.
+
+**[Get started with SharePoint agents — Microsoft Support](https://support.microsoft.com/en-us/office/get-started-with-sharepoint-agents-69e2faf9-2c1e-4baa-8305-23e625021bcf)**
+
+---
+
+#### Entry point 3: Copilot Studio
+
+The full builder. [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) is for agents that need to reach a broader audience, handle multi-step workflows, connect to external systems, or meet compliance requirements. It has a visual, no-code interface but requires more setup — and typically involves IT for deployment and licensing.
 
 | What you configure | Detail |
 |-------------------|--------|
@@ -98,9 +132,14 @@ For organisations on Microsoft 365, **Copilot Studio** is the no-code tool for b
 | Topics and flows | Defined conversation paths for specific use cases |
 | Connections | Microsoft 365 data, Power Automate flows, external connectors |
 
-**Individual vs. team:** Copilot Studio is explicitly team-first. Agents are built once, deployed to a channel or tool, and everyone uses the same configured version. It has the strongest governance and versioning story of any platform here — relevant for organisations with compliance requirements.
+**Individual vs. team:** Copilot Studio is explicitly team-first and has the strongest governance story of any platform covered here — relevant for organisations with compliance or audit requirements. Agents are built once, deployed to a channel, and everyone uses the same version.
 
-**Best for:** Organisations already invested in Microsoft 365 who want AI available within existing tools (Teams, SharePoint, Outlook) without asking people to switch to a new platform. More setup overhead than Gems or GPTs, but more control.
+**[Quickstart: create and deploy your first agent — Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started)**  
+**[Copilot Studio adoption hub — Microsoft](https://adoption.microsoft.com/en-us/ai-agents/copilot-studio/)**
+
+---
+
+**Best for:** Organisations already in Microsoft 365 who want AI available inside Tools people already use — Teams, SharePoint, Outlook — without asking anyone to switch platforms. Start with Agent Builder or SharePoint agents to learn the approach without a procurement conversation, then graduate to Copilot Studio when you need wider deployment or more control.
 
 ---
 
